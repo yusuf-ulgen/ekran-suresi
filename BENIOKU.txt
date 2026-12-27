@@ -1,0 +1,65 @@
+EKRAN SÜRESİ — kurulum
+======================
+
+1) Kur.bat dosyasına çift tıklayın.
+   - Masaüstüne "Ekran Süresi" kısa yolu oluşturulur.
+   - Program Windows açılınca arka planda (sistem tepsisinde, saatin yanında) kendiliğinden başlar.
+   - Bu isteğe bağlıdır: tepsi simgesine sağ tıklayıp "Windows açılınca başlat" işaretini kaldırabilirsiniz.
+
+2) Masaüstündeki "Ekran Süresi" kısa yoluna basınca panel açılır.
+   - Çarpıya (X) basınca program KAPANMAZ, tepside saymaya devam eder.
+   - Tamamen kapatmak için: tepsi simgesine sağ tık > "Çıkış (takibi durdur)".
+   - Panel kapalıyken program yalnızca birkaç MB RAM kullanır.
+
+3) Chrome'da hangi sitede ne kadar kaldığınızı görmek için (isteğe bağlı):
+   a) Chrome'da adres çubuğuna  chrome://extensions  yazın.
+   b) Sağ üstten "Geliştirici modu"nu açın.
+   c) "Paketlenmemiş öğe yükle" deyip bu klasördeki "ChromeEklentisi" klasörünü seçin.
+   Eklenti, aktif sekmenin yalnızca alan adını (ör. youtube.com) bu bilgisayardaki programa iletir; internete hiçbir şey göndermez.
+   Eklenti kurulmazsa siteler pencere başlığından tahmin edilir (~ işaretiyle gösterilir).
+
+Panel kullanımı
+- Üstten Gün / Hafta / Ay seçilir; ‹ › ya da klavyede ← → ile gün değişir.
+- Haftalık/aylık grafikte bir güne tıklayınca o günün detayı açılır.
+- Tab tuşu sekmeler arasında geçer, Esc paneli gizler.
+
+İki ekran
+- Toplam ekran süresi gerçek zamanı sayar: iki ekranda aynı anda bir şey açık olsa da 1 saat = 1 saat.
+- Bir uygulamanın süresi, onu aktif kullandığın (odakta olduğu) süredir.
+- Diğer ekranda açık duran uygulamalar ayrıca "2. ekranda açık" olarak gösterilir (çubuktaki açık renkli kısım).
+  Bu süre toplama eklenmez, böylece süreler şişmez.
+
+Gizli sekmeler
+- Chrome eklentisi kuruluyken gizli pencerede geçen süre hiçbir yere kaydedilmez (ne Chrome süresine ne sitelere).
+- Bunun için eklentinin kurulu olması gerekir. Eklenti güncellendiyse chrome://extensions sayfasında yenile simgesine bas.
+
+Siteler
+- GitHub, Bionluk gibi sitelerin tüm sayfaları tek site olarak sayılır.
+- Video/dizi sitelerinde (YouTube, Netflix, HBO Max, Twitch vb.) sitenin yanında ▸ çıkar; tıklayınca içerik ayrıntısı açılır.
+- YouTube'da kanal bazında süre için Chrome eklentisi gerekir (eklenti yoksa video başlığı gösterilir).
+
+Günlük hedef
+- Paneldeki büyük kartın sağ üstündeki "Hedef koy" alanına (ya da tepsi menüsündeki "Günlük hedef..." seçeneğine) tıklayıp günlük ekran süresi hedefini belirle.
+- Hedefin %90'ında Windows bildirimi gelir, %100'ünde ekranın ortasında bir uyarı açılır.
+- Uyarıdaki iki düğme de yalnızca pencereyi kapatır. Program bilgisayarı asla kapatmaz.
+- Hafta/Ay görünümünde bugünün süresi, dönemin günlük ortalamasıyla karşılaştırılır.
+
+Sözlerim
+- Hedef dolunca çıkan penceredeki seçimin 10 dakika sonra değerlendirilir ve "Sözlerim" sekmesinde listelenir.
+- "Bilgisayarı kapatacağım": 10 dakika içinde bilgisayar kapanır, yeniden başlar ya da uyursa tutuldu.
+- "Çalışmaya devam et": 10 dakika boyunca bilgisayar açık kalırsa tutuldu.
+- Program o sırada kapalıysa sonuç "Bilinmiyor" olur ve yüzdeye katılmaz.
+
+Limitler ve kategoriler
+- Uygulamalar / Siteler listesinde satırın sağındaki ⋯ simgesine tıklayıp günlük limit ve kategori seç.
+- Kategoriler sekmesinde Chrome süresi sitelere göre dağıtılır (YouTube Eğlence'ye, GitHub İş'e).
+
+Mola, haftalık özet, Excel
+- Mola süresi ve haftalık özet paneldeki "Ayarlar" düğmesinden değiştirilir.
+- "Excel'e aktar" ekranda seçili günü, haftayı ya da ayı .xlsx dosyasına yazar.
+
+Notlar
+- 5 dakika boyunca fare/klavye kullanılmazsa o süre sayılmaz.
+- Veriler: %LOCALAPPDATA%\EkranSuresi\veri  (her gün için bir dosya).
+- Kaldırmak için Kaldir.bat.
+- Kaynak kod EkranSuresi.cs ve Ozellikler.cs; değiştirirseniz derle.bat ile yeniden derleyebilirsiniz (ek bir şey kurmanız gerekmez).

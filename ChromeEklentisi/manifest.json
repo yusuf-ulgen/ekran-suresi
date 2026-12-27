@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Ekran Süresi - Sekme Takibi",
+  "version": "2.2.0",
+  "description": "Aktif sekmenin sitesini (ve video sitelerinde kanal/içerik adını) yalnızca bu bilgisayardaki Ekran Süresi uygulamasına (127.0.0.1) bildirir.",
+  "permissions": ["tabs", "alarms", "scripting"],
+  "host_permissions": ["http://127.0.0.1:47811/*", "*://*.youtube.com/*"],
+  "background": { "service_worker": "background.js" },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
