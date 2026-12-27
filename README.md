@@ -37,3 +37,7 @@ Kurulum, programı Windows açılışında başlayacak şekilde ayarlar. Bunu te
 `derle.bat` dosyasını çalıştır. Windows'la gelen .NET Framework derleyicisini kullanır, başka bir şey kurman gerekmez. Kaynak kod `EkranSuresi.cs` ve `Ozellikler.cs` dosyalarındadır.
 
 Bütün özelliklerin ayrıntılı anlatımı: [BENIOKU.txt](BENIOKU.txt)
+
+## Lisans
+
+[MIT](LICENSE): serbestçe kullanabilir, değiştirebilir ve paylaşabilirsin.
